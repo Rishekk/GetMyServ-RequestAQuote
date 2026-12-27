@@ -1,0 +1,34 @@
+:root { color-scheme: light; --ink:#182d28; --green:#166149; --line:#d5ddd4 }
+* {box-sizing:border-box}
+body {margin:0;background:#f5f6ef;color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header {display:flex;justify-content:space-between;align-items:center;padding:18px max(5vw,20px);border-bottom:1px solid var(--line);background:#fff}
+header>span,.meta,.amount span,.intro p {color:#50665c}
+.brand {font-size:22px;font-weight:750;letter-spacing:-1px;display:flex;align-items:center;gap:9px}
+.brand b {display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--green);color:white}
+main {max-width:1180px;margin:auto;padding:48px max(4vw,18px)}
+h1,h2,h3,p {margin:0}
+h1 {font:normal clamp(46px,7vw,78px)/1.05 Georgia,serif;letter-spacing:-.055em}
+h1 span {color:#759a35}
+.intro p {margin:12px 0 34px}
+.columns {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,1fr);gap:28px;align-items:start}
+.board-head,.meta,.amount {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h2 {font-size:23px;letter-spacing:-.04em}
+h3 {font:500 25px/1.2 Georgia,serif;margin:15px 0 22px;overflow-wrap:anywhere}
+ul {list-style:none;padding:0;margin:15px 0;display:grid;gap:12px}
+li,.form-panel {border:1px solid var(--line);border-radius:15px;background:white;padding:22px}
+.form-panel {border-top:4px solid var(--green)}
+form {display:grid}
+label {font-weight:600;font-size:14px;margin:16px 0 5px}
+input,select,button {font:inherit;border:1px solid #a9b9ad;border-radius:7px;padding:10px 12px;background:white;color:var(--ink);max-width:100%}
+input,form select {width:100%}
+button,select {cursor:pointer}
+:focus-visible {outline:3px solid #4874ab;outline-offset:2px}
+button.submit {display:flex;justify-content:space-between;margin-top:22px;background:var(--green);color:white;border:none;font-weight:650;padding:13px 16px}
+.tag {background:#e6efdc;color:#335135;border-radius:20px;padding:3px 10px;font-size:13px;font-weight:650}
+.meta,.amount span {font-size:14px;overflow-wrap:anywhere}
+.amount {border-top:1px solid #e5eae2;padding-top:12px}
+small,[role=alert] {color:#9a2f23}
+[aria-invalid=true] {border-color:#a42f24}
+output:not(:empty),[role=alert] {margin-top:12px}
+@media(max-width:760px) {.columns {grid-template-columns:1fr}.form-panel {grid-row:1}main {padding-top:30px}.intro p {margin-bottom:24px}}
+@media(max-width:400px) {header>span {font-size:12px}.board-head {align-items:flex-start}}
