@@ -47,7 +47,3 @@ Categories are Maintenance, Cleaning, Moving, Landscaping and Other. Each respon
 Run `npm test` with Node.js 22 or later. The unit suite checks field normalization, invalid input, AED precision and quote counts. After starting the stack, run `node --test integration/http.js` against a disposable local board. It creates one sample request and checks creation, listing, filtering and validation over HTTP.
 
 To check the mobile layout, open the board at a 390px viewport. The form moves above the cards. Submit a zero budget to see the field error, then use a positive amount to post the request.
-
-## AI disclosure
-
-OpenAI Codex generated the frontend, Express routes, Prisma schema and migration, Docker configuration, sample data, tests and documentation from the assignment brief. Codex also ran the unit suite and validated the Compose configuration.
