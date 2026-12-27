@@ -47,3 +47,8 @@ Categories are Maintenance, Cleaning, Moving, Landscaping and Other. Each respon
 Run `npm test` with Node.js 22 or later. The unit suite checks field normalization, invalid input, AED precision and quote counts. After starting the stack, run `node --test integration/http.js` against a disposable local board. It creates one sample request and checks creation, listing, filtering and validation over HTTP.
 
 To check the mobile layout, open the board at a 390px viewport. The form moves above the cards. Submit a zero budget to see the field error, then use a positive amount to post the request.
+
+
+## AI disclosure
+
+I used OpenAI Codex to help build the Next.js interface, Express API, Prisma schema and migrations, Docker setup, automated tests, and README. I ran the app locally with Docker Desktop. I used ElevenLabs Studio for the walkthrough narration.
